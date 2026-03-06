@@ -1,0 +1,243 @@
+* {
+    padding: 0%;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1em 3em;
+    color: white;
+    position: fixed;
+    width: 100%;
+
+}
+
+
+nav h1 {
+    font-family: 'Barlow', sans-serif;
+    font-size: 2.2em;
+    font-weight: 900;
+}
+
+nav ul {
+    display: flex;
+    gap: 3em;
+    list-style-type: none;
+    align-items: center;
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+nav ul li:last-child {
+    font-family: "Fraunces", serif;
+    border: 1px solid black;
+    padding: 1.2em;
+    border-radius: 35px;
+    font-size: .7em;
+    background-color: white;
+    color: black;
+    border: none;
+    font-weight: 700;
+
+}
+
+.main-heading {
+    background: url("images/image-header.jpg");
+    background-size: cover;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-repeat: no-repeat;
+
+
+}
+
+.main-heading h2 {
+    font-family: "Fraunces", serif;;
+    font-size: 3.3em;
+    letter-spacing: 10px;
+    text-align: center;
+    padding-top: 5%;
+    color: white;
+    font-weight: 900;
+    word-spacing: .2em;
+    margin-top: 100px;
+    margin-bottom: 200px;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.main-heading img {
+    text-align: center;
+    width: 60px;
+    height: 150px;
+}
+
+main {
+    width: 100%;
+}
+
+main .row {
+    display: flex;
+    width: 100vw;
+    height: 70vh;
+}
+
+main .row .col {
+    width: 50vw;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+}
+
+.txt-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2em;
+    padding: 6%;
+}
+
+.col h2 {
+    font-size: 4em;
+    font-family: "Fraunces", serif;
+    ;
+    font-weight: 900;
+
+}
+
+.col p {
+    font-size: 1.3em;
+    font-family: 'Barlow', sans-serif;
+    color: #979799;
+    line-height: 1.5;
+}
+
+.col h4 {
+    font-size: 1.3em;
+    text-transform: uppercase;
+    font-family: "Fraunces", serif;;
+    text-decoration: underline;
+    text-decoration-thickness: 14px;
+    text-underline-offset: 0px;
+    text-decoration-color: #FFF0BC;
+
+}
+
+.clients-div {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    padding: 6%;
+    align-items: center;
+    justify-self: center;
+}
+
+.clients-div h2 {
+    font-size: 1.5em;
+    font-family: "Fraunces", serif;
+    ;
+    color: #C7C6C5;
+    letter-spacing: 1.5px;
+    font-weight: 900;
+
+}
+
+.clients-div .all-clients {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.clients-div .all-clients .client {
+    text-align: center;
+    width: 36%;
+    padding: 6%;
+    gap: 1em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.clients-div .all-clients .client img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.clients-div .all-clients .client p {
+    font-size: 1.3em;
+    font-family: 'Barlow', sans-serif;
+    line-height: 1.5;
+    margin-top: 1em;
+}
+
+.clients-div .all-clients .client h4 {
+    font-size: 1.3em;
+    line-height: 2;
+    margin-top: 2em;
+    font-family: "Fraunces", serif;
+}
+
+.clients-div .all-clients .client h6 {
+    font-size: 1.1em;
+    line-height: 2;
+    color: #C7C6C5;
+}
+
+.footer-images {
+    display: flex;
+    height: 50vh;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-color: #90D4C6;
+    align-items: center;
+    padding: 5%;
+    gap: 3em;
+}
+
+footer h2 {
+    font-size: 2.5em;
+    font-family: "Fraunces", serif;;
+    color: #3D7B6E;
+    font-weight: 900;
+}
+
+footer ul {
+    display: flex;
+    color: #3D7B6E;
+    gap: 30px;
+    list-style-type: none;
+    font-size: 1.5em;
+    font-family: 'Barlow', sans-serif;
+}
+
+footer .icons {
+    margin-top: 5%;
+    display: flex;
+    gap: 1em;
+}
+
+footer .icons i {
+    font-size: 2em;
+    color: #3D7B6E;
+}
